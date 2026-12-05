@@ -1,0 +1,12 @@
+{
+  "name": "claude-wakatime",
+  "owner": { "name": "Lexx2140", "url": "https://github.com/Lexx2140" },
+  "description": "WakaTime time tracking for Claude Code.",
+  "plugins": [
+    {
+      "name": "claude-wakatime",
+      "source": "./",
+      "description": "Tracks time spent with Claude Code in WakaTime, per project."
+    }
+  ]
+}

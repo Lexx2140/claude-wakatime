@@ -1,0 +1,10 @@
+{
+  "name": "claude-wakatime",
+  "version": "0.1.0",
+  "description": "Tracks time spent with Claude Code in WakaTime: sends a heartbeat on every prompt, tool call and reply, attributed to the right project.",
+  "author": { "name": "Lexx2140", "url": "https://github.com/Lexx2140" },
+  "homepage": "https://github.com/Lexx2140/claude-wakatime",
+  "repository": "https://github.com/Lexx2140/claude-wakatime",
+  "license": "MIT",
+  "keywords": ["wakatime", "time-tracking", "productivity", "hooks"]
+}
